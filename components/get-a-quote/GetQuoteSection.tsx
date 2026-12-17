@@ -55,8 +55,6 @@ export default function GetQuoteSection() {
       id="get-a-quote"
       className="relative isolate w-full overflow-hidden bg-white py-8 sm:py-12 lg:py-12"
     >
-      {/* Background Decoration */}
-      <div className="pointer-events-none absolute right-0 top-0 -z-10 h-full w-[38%] bg-[#F4F6F8]" />
 
       <div className="relative mx-auto max-w-[1600px] px-5 sm:px-8 lg:px-12">
 
