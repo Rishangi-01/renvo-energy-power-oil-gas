@@ -58,27 +58,6 @@ export default function GetQuoteSection() {
 
       <div className="relative mx-auto max-w-[1600px] px-5 sm:px-8 lg:px-12">
 
-        {/* Section Heading */}
-        <motion.div
-          {...fadeUp(0.1)}
-          className="mx-auto mb-12 max-w-[750px] text-center lg:mb-16"
-        >
-          <div className="mb-5 flex items-center justify-center gap-3">
-            <span className="h-[2px] w-9 bg-[#F07824]" />
-            <span className="text-[11px] font-extrabold uppercase tracking-[0.23em] text-[#D85F12]">
-              {renvoContentData["components_get-a-quote_GetQuoteSection"].strings["text001"]}</span>
-            <span className="h-[2px] w-9 bg-[#F07824]" />
-          </div>
-
-          <h2 className="text-[32px] font-extrabold leading-[1.15] tracking-[-0.04em] text-[#123B56] sm:text-[42px] lg:text-[50px]">
-            {renvoContentData["components_get-a-quote_GetQuoteSection"].strings["text002"]}{renvoContentData["components_get-a-quote_GetQuoteSection"].strings["text003"]}
-            <span className="text-[#F07824]">{renvoContentData["components_get-a-quote_GetQuoteSection"].strings["text004"]}</span>
-          </h2>
-
-          <p className="mx-auto mt-5 max-w-[620px] text-sm leading-7 text-[#64748B] sm:text-base">
-            {renvoContentData["components_get-a-quote_GetQuoteSection"].strings["text005"]}</p>
-        </motion.div>
-
        
         <div className="grid items-stretch gap-10 lg:grid-cols-[0.85fr_1.15fr] lg:gap-14">
 
