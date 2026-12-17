@@ -69,14 +69,14 @@ export default function ProjectDetailsSection() {
   return (
     <section
       id="project-details"
-      className="relative overflow-hidden bg-[#F4F6F8] py-20 sm:py-24 lg:py-28"
+      className="relative overflow-hidden bg-[#F4F6F8] py-8 sm:py-12 lg:py-12"
     >
       
       <div
         className="pointer-events-none absolute -right-40 top-40 h-[400px] w-[400px] rounded-full bg-[#F07824]/[0.05] blur-[120px]"
       />
 
-      <div className="relative mx-auto max-w-[1600px] px-5 sm:px-8 lg:px-12 xl:px-16">
+      <div className="relative mx-auto max-w-[1600px] px-5 sm:px-8 lg:px-12">
 
         
         <motion.div

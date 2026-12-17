@@ -44,9 +44,9 @@ export default function ProjectDetailSec() {
   return (
     <section
       id="project-content"
-      className="relative bg-[#FFFFFF] py-16 sm:py-20 lg:py-24"
+      className="relative bg-[#FFFFFF] py-8 sm:py-12 lg:py-12"
     >
-      <div className="mx-auto max-w-[1600px] grid grid-cols-1 items-start gap-10 lg:grid-cols-[minmax(0,1fr)_340px] xl:grid-cols-[minmax(0,1fr)_370px] xl:gap-12 px-5 sm:px-8 lg:px-10">
+      <div className="mx-auto max-w-[1600px] grid grid-cols-1 items-start gap-10 lg:grid-cols-[minmax(0,1fr)_340px] xl:grid-cols-[minmax(0,1fr)_370px] xl:gap-12 px-5 sm:px-8 lg:px-12">
 
         <div className="min-w-0">
           {/* PROJECT BANNER IMAGE */}

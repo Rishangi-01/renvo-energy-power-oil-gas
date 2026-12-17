@@ -42,7 +42,7 @@ export default function DisclaimerHero({
       <div className="pointer-events-none absolute left-1/2 top-0 -z-10 h-48 w-80 -translate-x-1/2 rounded-full bg-[#F07824]/10 blur-[100px]" />
 
       
-      <div className="relative z-10 mx-auto w-full max-w-[1600px] px-5 py-16 text-center sm:px-8 lg:px-12">
+      <div className="relative z-10 mx-auto w-full max-w-[1600px] py-16 text-center px-5 sm:px-8 lg:px-12">
 
         
         <motion.h1

@@ -13,13 +13,13 @@ export default function OurClientSec() {
   return (
     <section
       id="clients"
-      className="relative overflow-hidden bg-[#F4F6F8] py-16 sm:py-20 lg:py-24 w-full"
+      className="relative overflow-hidden bg-[#F4F6F8] py-8 sm:py-12 lg:py-12 w-full"
     >
       {/* Background Decorations */}
       <div className="pointer-events-none absolute -left-32 top-20 h-72 w-72 rounded-full bg-[#F07824]/[0.04] blur-3xl" />
       <div className="pointer-events-none absolute -right-32 bottom-0 h-72 w-72 rounded-full bg-[#123B56]/[0.05] blur-3xl" />
 
-      <div className="relative z-10 mx-auto max-w-[1600px] px-5 sm:px-8 lg:px-10">
+      <div className="relative z-10 mx-auto max-w-[1600px] px-5 sm:px-8 lg:px-12">
 
         {/* Section Heading */}
         <motion.div

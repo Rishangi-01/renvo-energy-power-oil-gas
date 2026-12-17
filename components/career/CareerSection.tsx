@@ -46,7 +46,7 @@ export default function CareerSection() {
   return (
     <section
       id="career"
-      className="relative overflow-hidden bg-[#F4F6F8] py-16 sm:py-20 lg:py-24"
+      className="relative overflow-hidden bg-[#F4F6F8] py-8 sm:py-12 lg:py-12"
     >
       {/* Background Decoration */}
       <div className="pointer-events-none absolute -left-32 top-20 h-80 w-80 rounded-full bg-[#F07824]/[0.06] blur-[100px]" />

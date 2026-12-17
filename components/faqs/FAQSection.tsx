@@ -38,14 +38,14 @@ export default function FAQSection() {
   return (
     <section
       id="faqs"
-      className="relative overflow-hidden bg-white py-16 sm:py-20 lg:py-24"
+      className="relative overflow-hidden bg-white py-8 sm:py-12 lg:py-12"
     >
       {/* Background Decorations */}
       <div className="pointer-events-none absolute -left-32 top-20 h-80 w-80 rounded-full bg-[#F07824]/[0.05] blur-3xl" />
 
       <div className="pointer-events-none absolute -right-32 bottom-10 h-96 w-96 rounded-full bg-[#123B56]/[0.04] blur-3xl" />
 
-      <div className="relative z-10 mx-auto max-w-[1400px] px-5 sm:px-8 lg:px-10">
+      <div className="relative z-10 mx-auto max-w-[1600px] px-5 sm:px-8 lg:px-12">
         <div className="grid grid-cols-1 items-start gap-12 lg:grid-cols-[0.85fr_1.15fr] lg:gap-16">
           {/* LEFT CONTENT */}
           <motion.div

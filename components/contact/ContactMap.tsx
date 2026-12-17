@@ -16,9 +16,9 @@ export default function ContactMap() {
   const reduceMotion = useReducedMotion();
 
   return (
-    <section className="relative overflow-hidden bg-[#F4F6F8] py-16 sm:py-20 lg:py-24 w-full">
+    <section className="relative overflow-hidden bg-[#F4F6F8] py-8 sm:py-12 lg:py-12 w-full">
 
-      <div className="mx-auto max-w-[1500px] px-5 sm:px-8 lg:px-10">
+      <div className="mx-auto max-w-[1600px] px-5 sm:px-8 lg:px-12">
 
         {/* SECTION HEADING */}
         <motion.div

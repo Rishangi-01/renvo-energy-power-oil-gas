@@ -44,9 +44,9 @@ export default function ServiceDetailSec() {
   return (
     <section
       id="service-content"
-      className="relative bg-white py-16 sm:py-20 lg:py-24"
+      className="relative bg-white py-8 sm:py-12 lg:py-12"
     >
-      <div className="mx-auto grid max-w-[1600px] grid-cols-1 items-start gap-10 px-5 sm:px-8 lg:grid-cols-[minmax(0,1fr)_340px] lg:px-10 xl:grid-cols-[minmax(0,1fr)_370px] xl:gap-12">
+      <div className="mx-auto grid max-w-[1600px] grid-cols-1 items-start gap-10 lg:grid-cols-[minmax(0,1fr)_340px] px-5 sm:px-8 lg:px-12 xl:grid-cols-[minmax(0,1fr)_370px] xl:gap-12">
         {/* LEFT SIDE - SERVICE DETAILS */}
 
         <div className="min-w-0">

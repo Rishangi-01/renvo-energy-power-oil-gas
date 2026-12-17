@@ -17,7 +17,7 @@ export default function CertificateSection() {
   return (
     <section
       id="certificates"
-      className="relative overflow-hidden bg-[#F4F6F8] py-16 sm:py-20 lg:py-24 w-full"
+      className="relative overflow-hidden bg-[#F4F6F8] py-8 sm:py-12 lg:py-12 w-full"
     >
       <div className="mx-auto max-w-[1600px] px-5 sm:px-8 lg:px-12">
         {/* SECTION HEADING */}

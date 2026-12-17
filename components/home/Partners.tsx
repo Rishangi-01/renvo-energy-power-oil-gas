@@ -10,11 +10,10 @@ const partners = renvoContentData["components_home_Partners"]["partners"];
 export default function Partners() {
   const reduceMotion = useReducedMotion();
 
-  // Duplicate logos for a seamless infinite marquee.
   const duplicatedPartners = [...partners, ...partners];
 
   return (
-    <section className="relative isolate overflow-hidden bg-[#F07824] py-8 sm:py-12 lg:py-12 w-full">
+    <section className="relative isolate overflow-hidden bg-[#0B1F33] py-8 sm:py-12 lg:py-12 w-full">
 
       {/* BACKGROUND DECORATIONS */}
       <div className="pointer-events-none absolute inset-0 -z-10 overflow-hidden">
@@ -40,9 +39,7 @@ export default function Partners() {
               "linear-gradient(to right, transparent, black)",
           }}
         />
-
-        {/* Soft gradient */}
-        <div className="absolute inset-0 bg-gradient-to-r from-[#D85F12]/20 via-transparent to-[#FF8A24]/30" />
+        
 
         {/* Decorative circles */}
         <div className="absolute -right-20 -top-28 h-72 w-72 rounded-full border border-white/10" />
@@ -52,12 +49,6 @@ export default function Partners() {
 
       {/* LOGO SLIDER */}
       <div className="group relative mx-auto max-w-[1600px] overflow-hidden">
-
-        {/* Left fade */}
-        <div className="pointer-events-none absolute inset-y-0 left-0 z-20 w-10 bg-gradient-to-r from-[#F07824] to-transparent sm:w-16 lg:w-20" />
-
-        {/* Right fade */}
-        <div className="pointer-events-none absolute inset-y-0 right-0 z-20 w-10 bg-gradient-to-l from-[#F07824] to-transparent sm:w-16 lg:w-20" />
 
         <motion.div
           className="flex w-max"

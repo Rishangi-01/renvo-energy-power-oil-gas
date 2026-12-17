@@ -32,9 +32,8 @@ export default function MissionVisionSection() {
   return (
     <section
       id="mission-vision"
-      className="relative isolate overflow-hidden bg-[#F4F6F8] py-20 sm:py-24 lg:py-28"
+      className="relative isolate overflow-hidden bg-[#F4F6F8] py-8 sm:py-12 lg:py-12"
     >
-      {/* BACKGROUND IMAGE */}
       <div
         className="absolute inset-0 -z-10 bg-cover bg-center opacity-[0.035]"
         style={{
@@ -42,10 +41,9 @@ export default function MissionVisionSection() {
         }}
       />
 
-      {/* DECORATIVE GLOW */}
       <div className="pointer-events-none absolute -left-40 top-40 -z-10 h-96 w-96 rounded-full bg-[#F07824]/[0.07] blur-[120px]" />
 
-      <div className="mx-auto max-w-[1600px] px-5 sm:px-8 lg:px-12 xl:px-16">
+      <div className="mx-auto max-w-[1600px] px-5 sm:px-8 lg:px-12">
         {/* SECTION HEADING */}
         <motion.div
           variants={reveal}

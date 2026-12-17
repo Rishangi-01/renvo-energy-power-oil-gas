@@ -6190,27 +6190,27 @@
       "services": [
         {
           "name": "Oil & Gas Solutions",
-          "href": "/services/oil-gas"
+          "href": "/services"
         },
         {
           "name": "Power Generation",
-          "href": "/services/power-generation"
+          "href": "/services"
         },
         {
           "name": "Industrial Engineering",
-          "href": "/services/industrial-engineering"
+          "href": "/services"
         },
         {
           "name": "Energy Infrastructure",
-          "href": "/services/energy-infrastructure"
+          "href": "/services"
         },
         {
           "name": "Project Management",
-          "href": "/services/project-management"
+          "href": "/services"
         },
         {
           "name": "Technical Consulting",
-          "href": "/services/technical-consulting"
+          "href": "/services"
         }
       ],
       "socialLinks": [

@@ -25,11 +25,11 @@ export default function TermsConditionSec() {
   };
 
   return (
-    <section className="relative overflow-hidden bg-white py-16 sm:py-20 lg:py-24 w-full">
+    <section className="relative overflow-hidden bg-white py-8 sm:py-12 lg:py-12 w-full">
       {/* BACKGROUND DECORATION */}
       <div className="pointer-events-none absolute -right-32 top-20 h-80 w-80 rounded-full bg-[#F07824]/[0.04] blur-3xl" />
 
-      <div className="relative mx-auto max-w-[1200px] px-5 sm:px-8 lg:px-10">
+      <div className="relative mx-auto max-w-[1200px] px-5 sm:px-8 lg:px-12">
         {/* SECTION HEADING */}
         <motion.div
           initial="hidden"

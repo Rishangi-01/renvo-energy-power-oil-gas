@@ -18,14 +18,14 @@ export default function TestimonialSec() {
   return (
     <section
       id="testimonials"
-      className="relative overflow-hidden bg-[#F4F6F8] py-16 sm:py-20 lg:py-24"
+      className="relative overflow-hidden bg-[#F4F6F8] py-8 sm:py-12 lg:py-12"
     >
       {/* Background Decorations */}
       <div className="pointer-events-none absolute -left-32 top-20 h-80 w-80 rounded-full bg-[#F07824]/[0.04] blur-3xl" />
 
       <div className="pointer-events-none absolute -right-32 bottom-0 h-96 w-96 rounded-full bg-[#123B56]/[0.05] blur-3xl" />
 
-      <div className="relative z-10 mx-auto max-w-[1600px] px-5 sm:px-8 lg:px-10">
+      <div className="relative z-10 mx-auto max-w-[1600px] px-5 sm:px-8 lg:px-12">
 
         {/* TESTIMONIAL GRID */}
         <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-3">

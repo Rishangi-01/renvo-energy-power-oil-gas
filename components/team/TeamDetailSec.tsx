@@ -42,9 +42,9 @@ export default function TeamDetailSec() {
   };
 
   return (
-    <section className="relative overflow-hidden bg-white py-16 sm:py-20 lg:py-24">
+    <section className="relative overflow-hidden bg-white py-8 sm:py-12 lg:py-12">
 
-      <div className="mx-auto max-w-[1400px] px-5 sm:px-8 lg:px-10">
+      <div className="mx-auto max-w-[1600px] px-5 sm:px-8 lg:px-12">
 
         <div className="grid grid-cols-1 items-center gap-10 lg:grid-cols-2 lg:gap-16 xl:gap-20">
 
