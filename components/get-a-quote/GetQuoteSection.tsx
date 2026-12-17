@@ -46,7 +46,7 @@ export default function GetQuoteSection() {
   const handleSubmit = (e: React.FormEvent<HTMLFormElement>) => {
     e.preventDefault();
 
-    // Connect your API here before showing success.
+  
     setSubmitted(true);
   };
 
@@ -79,15 +79,15 @@ export default function GetQuoteSection() {
             {renvoContentData["components_get-a-quote_GetQuoteSection"].strings["text005"]}</p>
         </motion.div>
 
-        {/* Main Content */}
+       
         <div className="grid items-stretch gap-10 lg:grid-cols-[0.85fr_1.15fr] lg:gap-14">
 
-          {/* Left Information Panel */}
+          
           <motion.div
             {...fadeUp(0.2)}
             className="relative flex min-h-[580px] flex-col justify-between overflow-hidden bg-[#0B1F33] p-7 sm:p-10 lg:p-11"
           >
-            {/* Background Image */}
+       
             <div className="absolute inset-0">
               <Image
                 src={renvoContentData["components_get-a-quote_GetQuoteSection"].strings["text006"]}
@@ -98,7 +98,7 @@ export default function GetQuoteSection() {
               />
             </div>
 
-            {/* Decorative Elements */}
+       
             <div className="absolute -right-20 -top-20 h-64 w-64 rounded-full border border-white/10" />
             <div className="absolute -right-12 -top-12 h-48 w-48 rounded-full border border-[#F07824]/20" />
 
@@ -116,7 +116,7 @@ export default function GetQuoteSection() {
               <p className="mt-5 max-w-[410px] text-sm leading-7 text-white/65">
                 {renvoContentData["components_get-a-quote_GetQuoteSection"].strings["text010"]}</p>
 
-              {/* Feature List */}
+       
               <div className="mt-9 space-y-5">
                 {featureHighlights.map((item, index) => (
                   <motion.div
@@ -144,7 +144,7 @@ export default function GetQuoteSection() {
               </div>
             </div>
 
-            {/* Contact Information */}
+       
             <div className="relative z-10 mt-12 border-t border-white/15 pt-7">
               <p className="mb-5 text-[10px] font-bold uppercase tracking-[0.2em] text-white/45">
                 {renvoContentData["components_get-a-quote_GetQuoteSection"].strings["text011"]}</p>
@@ -167,7 +167,7 @@ export default function GetQuoteSection() {
             </div>
           </motion.div>
 
-          {/* Right Quote Form */}
+       
           <motion.div
             {...fadeUp(0.35)}
             className="relative flex flex-col justify-center border border-[#DCE3E9] bg-white p-6 shadow-[0_15px_60px_rgba(11,31,51,0.05)] sm:p-9 lg:p-11"
@@ -214,7 +214,7 @@ export default function GetQuoteSection() {
                 onSubmit={handleSubmit}
                 className="space-y-5"
               >
-                {/* Name and Company */}
+       
                 <div className="grid grid-cols-1 gap-5 sm:grid-cols-2">
                   <div>
                     <label className="mb-2 block text-[11px] font-bold text-[#123B56]">
@@ -244,7 +244,7 @@ export default function GetQuoteSection() {
                   </div>
                 </div>
 
-                {/* Email and Phone */}
+       
                 <div className="grid grid-cols-1 gap-5 sm:grid-cols-2">
                   <div>
                     <label className="mb-2 block text-[11px] font-bold text-[#123B56]">
@@ -275,7 +275,7 @@ export default function GetQuoteSection() {
                   </div>
                 </div>
 
-                {/* Service Selection */}
+       
                 <div>
                   <label className="mb-2 block text-[11px] font-bold text-[#123B56]">
                     {renvoContentData["components_get-a-quote_GetQuoteSection"].strings["text033"]}<span className="text-[#F07824]">{renvoContentData["components_get-a-quote_GetQuoteSection"].strings["text034"]}</span>
@@ -297,7 +297,7 @@ export default function GetQuoteSection() {
                   </select>
                 </div>
 
-                {/* Budget and Timeline */}
+       
                 <div className="grid grid-cols-1 gap-5 sm:grid-cols-2">
                   <div>
                     <label className="mb-2 block text-[11px] font-bold text-[#123B56]">
@@ -337,7 +337,7 @@ export default function GetQuoteSection() {
                   </div>
                 </div>
 
-                {/* Project Details */}
+       
                 <div>
                   <label className="mb-2 block text-[11px] font-bold text-[#123B56]">
                     {renvoContentData["components_get-a-quote_GetQuoteSection"].strings["text065"]}<span className="text-[#F07824]">{renvoContentData["components_get-a-quote_GetQuoteSection"].strings["text066"]}</span>
@@ -353,7 +353,7 @@ export default function GetQuoteSection() {
                   />
                 </div>
 
-                {/* Submit Button */}
+       
                 <div className="flex flex-wrap items-center gap-4 pt-2">
                   <button
                     type="submit"

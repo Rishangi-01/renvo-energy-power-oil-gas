@@ -39,7 +39,7 @@ export default function CareerSection() {
   const handleSubmit = (e: React.FormEvent<HTMLFormElement>) => {
     e.preventDefault();
 
-    // Connect your application API here.
+   
     setSubmitted(true);
   };
 
@@ -48,44 +48,12 @@ export default function CareerSection() {
       id="career"
       className="relative overflow-hidden bg-[#F4F6F8] py-8 sm:py-12 lg:py-12"
     >
-      {/* Background Decoration */}
+      
       <div className="pointer-events-none absolute -left-32 top-20 h-80 w-80 rounded-full bg-[#F07824]/[0.06] blur-[100px]" />
       <div className="pointer-events-none absolute -right-32 bottom-0 h-96 w-96 rounded-full bg-[#123B56]/[0.07] blur-[110px]" />
 
       <div className="relative z-10 mx-auto max-w-[1600px] px-5 sm:px-8 lg:px-12">
-        {/* SECTION HEADING */}
-        <motion.div
-          variants={fadeUp}
-          initial="hidden"
-          whileInView="visible"
-          viewport={{ once: true, amount: 0.2 }}
-          className="mx-auto mb-12 max-w-5xl text-center sm:mb-16"
-        >
-          <motion.div
-            initial={reduceMotion ? false : { opacity: 0, y: 20 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            transition={{ duration: 0.7 }}
-            className="mb-4 flex items-center justify-center gap-3"
-          >
-            <span className="h-[2px] w-8 bg-[#F07824]" />
-
-            <span className="text-[11px] font-extrabold uppercase tracking-[0.23em] text-[#D85F12] sm:text-xs">
-              {renvoContentData["components_career_CareerSection"].strings["text001"]}</span>
-
-            <span className="h-[2px] w-8 bg-[#F07824]" />
-          </motion.div>
-
-          <h2 className="mt-5 text-3xl font-extrabold leading-tight tracking-tight text-[#0B1F33] sm:text-4xl lg:text-5xl">
-            {renvoContentData["components_career_CareerSection"].strings["text002"]}{renvoContentData["components_career_CareerSection"].strings["text003"]}
-            <span className="mt-1 text-[#F07824]"> {renvoContentData["components_career_CareerSection"].strings["text004"]}</span>
-          </h2>
-
-          <p className="mx-auto mt-5 max-w-2xl text-sm leading-7 text-[#64748B] sm:text-base">
-            {renvoContentData["components_career_CareerSection"].strings["text005"]}</p>
-
-          <div className="mx-auto mt-6 h-1 w-16 rounded-full bg-[#F07824]" />
-        </motion.div>
+     
 
         {/* MAIN CONTENT */}
         <div className="grid grid-cols-1 items-stretch gap-8 lg:grid-cols-2 lg:gap-12">

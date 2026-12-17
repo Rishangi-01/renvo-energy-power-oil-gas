@@ -86,36 +86,7 @@ export default function BlogDetailSec() {
             <div className="absolute bottom-5 left-5 flex items-center gap-2">
               <span className="h-1 w-8 rounded-full bg-[#F07824]" />
               <span className="text-[10px] font-bold uppercase tracking-[0.18em] text-white">
-                {renvoContentData["components_blog_BlogDetailsSec"].strings["text001"]}</span>
-            </div>
-          </motion.div>
-
-          {/* BLOG META INFORMATION */}
-          <motion.div
-            variants={fadeUp}
-            initial="hidden"
-            whileInView="visible"
-            viewport={{ once: true, amount: 0.2 }}
-            className="mt-6 flex flex-wrap items-center gap-x-5 gap-y-3 border-b border-[#DCE3E9] pb-5"
-          >
-            <div className="flex items-center gap-2 text-xs text-[#64748B]">
-              <FolderOpen size={15} className="text-[#F07824]" />
-              {blogContent.category}
-            </div>
-
-            <div className="flex items-center gap-2 text-xs text-[#64748B]">
-              <CalendarDays size={15} className="text-[#F07824]" />
-              {blogContent.date}
-            </div>
-
-            <div className="flex items-center gap-2 text-xs text-[#64748B]">
-              <UserRound size={15} className="text-[#F07824]" />
-              {blogContent.author}
-            </div>
-
-            <div className="flex items-center gap-2 text-xs text-[#64748B]">
-              <Clock3 size={15} className="text-[#F07824]" />
-              {blogContent.readTime}
+                {blogContent.category}</span>
             </div>
           </motion.div>
 

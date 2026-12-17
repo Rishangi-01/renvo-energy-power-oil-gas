@@ -20,39 +20,6 @@ export default function CertificateSection() {
       className="relative overflow-hidden bg-[#F4F6F8] py-8 sm:py-12 lg:py-12 w-full"
     >
       <div className="mx-auto max-w-[1600px] px-5 sm:px-8 lg:px-12">
-        {/* SECTION HEADING */}
-        <motion.div
-          initial={{ opacity: 0, y: 25 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true }}
-          transition={{ duration: 0.7 }}
-          className="mx-auto mb-12 max-w-2xl text-center"
-        >
-          <motion.div
-            initial={reduceMotion ? false : { opacity: 0, y: 20 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            transition={{ duration: 0.7 }}
-            className="mb-4 flex items-center justify-center gap-3"
-          >
-            <span className="h-[2px] w-8 bg-[#F07824]" />
-
-            <span className="text-[11px] font-extrabold uppercase tracking-[0.23em] text-[#D85F12] sm:text-xs">
-              {renvoContentData["components_certificates_CertificateSection"].strings["text001"]}</span>
-
-            <span className="h-[2px] w-8 bg-[#F07824]" />
-          </motion.div>
-
-          <h2 className="mt-5 text-3xl font-extrabold leading-tight tracking-tight text-[#0B1F33] sm:text-4xl lg:text-[44px]">
-            {renvoContentData["components_certificates_CertificateSection"].strings["text002"]}{renvoContentData["components_certificates_CertificateSection"].strings["text003"]}
-            <span className="text-[#F07824]">{renvoContentData["components_certificates_CertificateSection"].strings["text004"]}</span>
-          </h2>
-
-          <div className="mx-auto mt-5 h-[3px] w-16 rounded-full bg-[#F07824]" />
-
-          <p className="mt-5 text-sm leading-7 text-[#64748B] sm:text-base">
-            {renvoContentData["components_certificates_CertificateSection"].strings["text005"]}</p>
-        </motion.div>
 
         {/* CERTIFICATE GRID */}
         <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-4">

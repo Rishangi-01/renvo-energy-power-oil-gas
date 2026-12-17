@@ -48,15 +48,16 @@ export default function Navbar() {
   }, []);
 
   useEffect(() => {
-    const current = navItems.find((item) => {
-      if (item.href === "/") return pathname === "/";
-      return pathname === item.href || pathname.startsWith(item.href + "/");
-    });
+  const current = navItems.find((item) => {
+    if (item.href.startsWith("#")) return false;
 
-    if (current) {
-      setActiveItem(current.href);
-    }
-  }, [pathname]);
+    if (item.href === "/") return pathname === "/";
+
+    return pathname === item.href || pathname.startsWith(item.href + "/");
+  });
+
+  setActiveItem(current ? current.href : "");
+}, [pathname]);
 
   useEffect(() => {
     if (pathname !== "/") return;
@@ -93,9 +94,14 @@ export default function Navbar() {
   }, [pathname]);
 
   const isActive = (href: string) => {
-    if (href === "/") return pathname === "/";
-    return pathname === href || pathname.startsWith(href + "/");
-  };
+  if (href.startsWith("#")) {
+    return pathname === "/" && activeItem === href;
+  }
+
+  if (href === "/") return pathname === "/";
+
+  return pathname === href || pathname.startsWith(href + "/");
+};
 
   return (
     <>
@@ -105,8 +111,8 @@ export default function Navbar() {
         transition={{ duration: 0.7, ease: [0.22, 1, 0.36, 1] }}
         className={`fixed top-0 left-0 z-[100] w-full transition-all duration-500 ${
           scrolled
-            ? "bg-[#081725]/95 shadow-[0_8px_35px_rgba(0,0,0,0.22)] backdrop-blur-xl"
-            : "bg-[#081725]"
+            ? "bg-gradient-to-br from-[#081725]/90 via-[#081725]/95 to-[#081725]"
+            : "bg-gradient-to-br from-[#08172500] via-[#08172500] to-[#08172500]"
         }`}
       >
         <div className="mx-auto flex h-[82px] max-w-[1600px] items-center justify-between gap-5 px-5 sm:px-8 lg:px-12">
@@ -139,8 +145,8 @@ export default function Navbar() {
                   href={item.href}
                   onClick={() => setActiveItem(item.href)}
                   className={`relative flex items-center gap-1.5 rounded-lg px-3.5 py-3 text-[13px] font-bold tracking-wide transition-all duration-300 xl:px-4 ${
-                    isActive(item.href) || activeItem === item.href
-                      ? "bg-white text-[#0B1F33]"
+                    isActive(item.href)
+                      ? "bg-[#F07824] text-[#FFF]"
                       : "text-white/90 hover:bg-white/10 hover:text-[#F07824]"
                   }`}
                 >
@@ -190,7 +196,7 @@ export default function Navbar() {
           <div className="hidden lg:flex shrink-0 items-center gap-4">
             <Link
               href={renvoContentData["components_layout_Navbar"].strings["text005"]}
-              className="group flex h-[53px] items-center gap-4 overflow-hidden rounded-[9px] bg-[#168DE0] pl-5 pr-1.5 text-[14px] font-bold text-white transition-all duration-300 hover:bg-[#F07824]"
+              className="group flex h-[53px] items-center gap-4 overflow-hidden rounded-[9px] bg-[#F07824] pl-5 pr-1.5 text-[14px] font-bold text-white transition-all duration-300 hover:bg-[#F07824]"
             >
               <span>{renvoContentData["components_layout_Navbar"].strings["text006"]}</span>
 

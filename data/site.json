@@ -5683,6 +5683,23 @@
           "desc": "Services aligned with your business requirements."
         }
       ],
+      "contactDetails": [
+        {
+          "icon": "MapPin",
+          "title": "Our Location",
+          "desc": "742 Evergreen Terrace (or 123 Main St), Springfield, IL (Illinois), 62704, United States"
+        },
+        {
+          "icon": "Phone",
+          "title": "Call Us",
+          "desc": "+1 000 000 0000"
+        },
+        {
+          "icon": "Mail",
+          "title": "Email Us",
+          "desc": "info@XYZ.com"
+        }
+      ],
       "strings": {
         "text001": "Request A Quote",
         "text002": "Let's Discuss Your",
@@ -6184,7 +6201,7 @@
         },
         {
           "name": "Contact Us",
-          "href": "/contact-us"
+          "href": "/contact"
         }
       ],
       "services": [
@@ -6556,7 +6573,7 @@
           "id": 4,
           "title": "Industrial Fabrication",
           "description": "High-quality fabrication and structural engineering for industrial facilities.",
-          "image": "/images/project-5.webp",
+          "image": "/images/project-3.webp",
           "href": "/projects/industrial-fabrication"
         },
         {
@@ -6770,7 +6787,7 @@
           "id": 5,
           "title": "Bridge Development",
           "category": "Infrastructure",
-          "image": "/images/project-5.webp",
+          "image": "/images/project-3.webp",
           "link": "/projects/project-details"
         },
         {
@@ -6852,7 +6869,7 @@
           "id": 4,
           "title": "Industrial Fabrication",
           "description": "Precision fabrication and structural engineering services.",
-          "image": "/images/project-5.webp",
+          "image": "/images/project-3.webp",
           "href": "/services/service-details"
         },
         {
@@ -6947,7 +6964,7 @@
           "id": "05",
           "title": "Civil Engineering",
           "description": "Developing durable infrastructure through expert planning, innovative construction methods, and sustainable engineering practices.",
-          "image": "/images/project-5.webp",
+          "image": "/images/project-3.webp",
           "icon": "Building2",
           "href": "/services/service-details"
         },

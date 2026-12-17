@@ -2,18 +2,39 @@
 "use client";
 
 import Image from "next/image";
+import { useState } from "react";
 import { motion, useReducedMotion } from "framer-motion";
 import {
   Quote,
   Star,
   MessageSquareQuote,
+  ChevronLeft,
+  ChevronRight,
 } from "lucide-react";
 import { renvoContentData } from "@/data";
 
-const testimonials = renvoContentData["components_testimonials_TestimonialSec"]["testimonials"];
+const testimonials =
+  renvoContentData["components_testimonials_TestimonialSec"]["testimonials"];
+
+const ITEMS_PER_PAGE = 6;
 
 export default function TestimonialSec() {
   const reduceMotion = useReducedMotion();
+
+  const [currentPage, setCurrentPage] = useState(1);
+
+  const totalPages = Math.ceil(testimonials.length / ITEMS_PER_PAGE);
+
+  const startIndex = (currentPage - 1) * ITEMS_PER_PAGE;
+
+  const currentTestimonials = testimonials.slice(
+    startIndex,
+    startIndex + ITEMS_PER_PAGE
+  );
+
+  const handlePageChange = (page: number) => {
+    setCurrentPage(page);
+  };
 
   return (
     <section
@@ -30,9 +51,9 @@ export default function TestimonialSec() {
         {/* TESTIMONIAL GRID */}
         <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-3">
 
-          {testimonials.map((item, index) => (
+          {currentTestimonials.map((item, index) => (
             <motion.div
-              key={index}
+              key={startIndex + index}
               initial={
                 reduceMotion
                   ? false
@@ -62,7 +83,6 @@ export default function TestimonialSec() {
 
               {/* Quote Icon */}
               <div className="mb-5 flex items-center justify-between">
-
                 <div className="flex h-11 w-11 items-center justify-center rounded-lg bg-[#FFF2E8] text-[#F07824] transition-all duration-300 group-hover:bg-[#F07824] group-hover:text-white">
                   <Quote size={22} />
                 </div>
@@ -71,14 +91,13 @@ export default function TestimonialSec() {
                   size={35}
                   className="text-[#DCE3E9] transition-colors duration-300 group-hover:text-[#F07824]/30"
                 />
-
               </div>
 
               {/* Rating */}
               <div className="mb-5 flex items-center gap-1">
-                {[1, 2, 3, 4, 5].map((star, index) => (
+                {[1, 2, 3, 4, 5].map((star) => (
                   <Star
-                    key={index}
+                    key={star}
                     size={15}
                     fill="#F07824"
                     stroke="#F07824"
@@ -86,12 +105,28 @@ export default function TestimonialSec() {
                 ))}
 
                 <span className="ml-2 text-[11px] font-bold text-[#64748B]">
-                  {renvoContentData["components_testimonials_TestimonialSec"].strings["text001"]}</span>
+                  {
+                    renvoContentData[
+                      "components_testimonials_TestimonialSec"
+                    ].strings["text001"]
+                  }
+                </span>
               </div>
 
               {/* Review */}
               <p className="mb-7 flex-1 text-[13px] leading-[1.9] text-[#64748B] transition-colors duration-300 group-hover:text-[#123B56]">
-                {renvoContentData["components_testimonials_TestimonialSec"].strings["text002"]}{item.review}{renvoContentData["components_testimonials_TestimonialSec"].strings["text003"]}</p>
+                {
+                  renvoContentData[
+                    "components_testimonials_TestimonialSec"
+                  ].strings["text002"]
+                }
+                {item.review}
+                {
+                  renvoContentData[
+                    "components_testimonials_TestimonialSec"
+                  ].strings["text003"]
+                }
+              </p>
 
               {/* Divider */}
               <div className="mb-5 h-px w-full bg-[#DCE3E9] transition-colors duration-300 group-hover:bg-[#F07824]/40" />
@@ -133,6 +168,59 @@ export default function TestimonialSec() {
           ))}
 
         </div>
+
+        {/* PAGINATION */}
+        {totalPages > 1 && (
+          <div className="mt-10 flex flex-wrap items-center justify-center gap-2">
+
+            {/* Previous */}
+            <button
+              onClick={() => handlePageChange(currentPage - 1)}
+              disabled={currentPage === 1}
+              aria-label="Previous page"
+              className="flex h-10 w-10 items-center justify-center rounded-lg border border-[#DCE3E9] bg-white text-[#123B56] transition-all duration-300 hover:border-[#F07824] hover:bg-[#FFF2E8] hover:text-[#F07824] disabled:cursor-not-allowed disabled:opacity-40"
+            >
+              <ChevronLeft size={18} />
+            </button>
+
+            {/* Page Numbers */}
+            {Array.from({ length: totalPages }, (_, index) => index + 1).map(
+              (page) => (
+                <button
+                  key={page}
+                  onClick={() => handlePageChange(page)}
+                  aria-label={`Go to page ${page}`}
+                  aria-current={currentPage === page ? "page" : undefined}
+                  className={`flex h-10 min-w-10 items-center justify-center rounded-lg border px-3 text-sm font-bold transition-all duration-300 ${
+                    currentPage === page
+                      ? "border-[#F07824] bg-[#F07824] text-white shadow-md shadow-[#F07824]/20"
+                      : "border-[#DCE3E9] bg-white text-[#123B56] hover:border-[#F07824] hover:bg-[#FFF2E8] hover:text-[#F07824]"
+                  }`}
+                >
+                  {page}
+                </button>
+              )
+            )}
+
+            {/* Next */}
+            <button
+              onClick={() => handlePageChange(currentPage + 1)}
+              disabled={currentPage === totalPages}
+              aria-label="Next page"
+              className="flex h-10 w-10 items-center justify-center rounded-lg border border-[#DCE3E9] bg-white text-[#123B56] transition-all duration-300 hover:border-[#F07824] hover:bg-[#FFF2E8] hover:text-[#F07824] disabled:cursor-not-allowed disabled:opacity-40"
+            >
+              <ChevronRight size={18} />
+            </button>
+
+          </div>
+        )}
+
+        {/* PAGE INFO */}
+        {totalPages > 1 && (
+          <p className="mt-4 text-center text-xs font-medium text-[#94A3B8]">
+            Showing {startIndex + 1}–{Math.min(startIndex + ITEMS_PER_PAGE, testimonials.length)} of {testimonials.length} testimonials
+          </p>
+        )}
 
       </div>
     </section>

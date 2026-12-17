@@ -1,22 +1,36 @@
+
 "use client";
 
 import Image from "next/image";
 import Link from "next/link";
+import { useState } from "react";
 import { motion, useReducedMotion } from "framer-motion";
 import {
   ArrowRight,
   ArrowUpRight,
-  MessageCircle,
-  Heart,
   CalendarDays,
-  MoveRight,
+  ChevronLeft,
+  ChevronRight,
 } from "lucide-react";
-import { renvoContentData, formatSiteContent} from "@/data";
+import { renvoContentData, formatSiteContent } from "@/data";
 
 const blogs = renvoContentData["components_blog_BlogCards"]["blogs"];
 
+const ITEMS_PER_PAGE = 6;
+
 export default function BlogCards() {
   const reduceMotion = useReducedMotion();
+
+  const [currentPage, setCurrentPage] = useState(1);
+
+  const totalPages = Math.ceil(blogs.length / ITEMS_PER_PAGE);
+
+  const startIndex = (currentPage - 1) * ITEMS_PER_PAGE;
+
+  const currentBlogs = blogs.slice(
+    startIndex,
+    startIndex + ITEMS_PER_PAGE
+  );
 
   const fadeUp = (delay = 0) => ({
     initial: reduceMotion ? false : { opacity: 0, y: 35 },
@@ -29,6 +43,17 @@ export default function BlogCards() {
     },
   });
 
+  const handlePageChange = (page: number) => {
+    if (page < 1 || page > totalPages) return;
+
+    setCurrentPage(page);
+
+    document.getElementById("blogs")?.scrollIntoView({
+      behavior: reduceMotion ? "auto" : "smooth",
+      block: "start",
+    });
+  };
+
   return (
     <section
       id="blogs"
@@ -40,7 +65,8 @@ export default function BlogCards() {
       <div
         className="pointer-events-none absolute bottom-10 right-8 -z-10 h-40 w-40 opacity-[0.12]"
         style={{
-          backgroundImage: "radial-gradient(#F07824 1.5px, transparent 1.5px)",
+          backgroundImage:
+            "radial-gradient(#F07824 1.5px, transparent 1.5px)",
           backgroundSize: "13px 13px",
         }}
       />
@@ -49,16 +75,19 @@ export default function BlogCards() {
 
         {/* BLOG GRID */}
         <div className="grid grid-cols-1 gap-7 sm:grid-cols-2 lg:grid-cols-3 lg:gap-6 xl:gap-7">
-          {blogs.map((blog, index) => (
+          {currentBlogs.map((blog, index) => (
             <motion.article
-              key={index}
-              {...fadeUp(0.15 + index * 0.15)}
+              key={blog.slug}
+              {...fadeUp(0.1 + index * 0.1)}
               className="group relative flex h-full flex-col overflow-hidden bg-white shadow-[0_10px_35px_rgba(11,31,51,0.07)] transition-all duration-500 hover:-translate-y-2 hover:shadow-[0_22px_50px_rgba(11,31,51,0.13)]"
             >
               {/* BLOG IMAGE */}
               <Link
                 href={blog.slug}
-                aria-label={formatSiteContent(renvoContentData["components_blog_BlogCards"].strings["text002"], [blog.title])}
+                aria-label={formatSiteContent(
+                  renvoContentData["components_blog_BlogCards"].strings["text002"],
+                  [blog.title]
+                )}
                 className="relative block aspect-[1.43/1] overflow-hidden bg-[#DCE3E9]"
               >
                 <Image
@@ -91,7 +120,6 @@ export default function BlogCards() {
 
               {/* BLOG CONTENT */}
               <div className="flex flex-1 flex-col px-6 pb-6 pt-7 sm:px-7 sm:pt-8">
-                {/* TITLE */}
                 <Link href={blog.slug} className="group/title">
                   <h3 className="text-[19px] font-bold leading-snug tracking-[-0.02em] text-[#0B1F33] transition-colors duration-300 group-hover/title:text-[#F07824] sm:text-[20px]">
                     {blog.title}
@@ -106,17 +134,18 @@ export default function BlogCards() {
 
               {/* BLOG FOOTER */}
               <div className="flex items-center justify-between gap-3 border-t border-[#DCE3E9] px-6 py-5 sm:px-7">
-                {/* LIKE + COMMENT */}
-                <div className="flex items-center gap-3">
-                
-                </div>
+                <div className="flex items-center gap-3" />
 
                 {/* READ MORE */}
                 <Link
                   href={blog.slug}
                   className="group/read flex shrink-0 items-center gap-2 text-[11px] font-extrabold uppercase tracking-wide text-[#F07824] transition-colors hover:text-[#D85F12]"
                 >
-                  {renvoContentData["components_blog_BlogCards"].strings["text001"]}<ArrowRight
+                  {
+                    renvoContentData["components_blog_BlogCards"]
+                      .strings["text001"]
+                  }
+                  <ArrowRight
                     size={16}
                     className="transition-transform duration-300 group-hover/read:translate-x-1"
                   />
@@ -125,6 +154,62 @@ export default function BlogCards() {
             </motion.article>
           ))}
         </div>
+
+        {/* PAGINATION */}
+        {totalPages > 1 && (
+          <div className="mt-12 flex flex-wrap items-center justify-center gap-2 sm:mt-16">
+
+            {/* PREVIOUS */}
+            <button
+              type="button"
+              onClick={() => handlePageChange(currentPage - 1)}
+              disabled={currentPage === 1}
+              aria-label="Previous page"
+              className="flex h-11 w-11 items-center justify-center border border-[#DCE3E9] bg-white text-[#0B1F33] transition-all duration-300 hover:border-[#F07824] hover:bg-[#F07824] hover:text-white disabled:cursor-not-allowed disabled:opacity-40 disabled:hover:border-[#DCE3E9] disabled:hover:bg-white disabled:hover:text-[#0B1F33]"
+            >
+              <ChevronLeft size={19} />
+            </button>
+
+            {/* PAGE NUMBERS */}
+            {Array.from({ length: totalPages }, (_, index) => index + 1).map(
+              (page) => (
+                <button
+                  key={page}
+                  type="button"
+                  onClick={() => handlePageChange(page)}
+                  aria-label={`Go to page ${page}`}
+                  aria-current={currentPage === page ? "page" : undefined}
+                  className={`flex h-11 min-w-11 items-center justify-center border px-3 text-sm font-bold transition-all duration-300 ${
+                    currentPage === page
+                      ? "border-[#F07824] bg-[#F07824] text-white shadow-[0_5px_15px_rgba(240,120,36,0.25)]"
+                      : "border-[#DCE3E9] bg-white text-[#0B1F33] hover:border-[#F07824] hover:bg-[#F07824] hover:text-white"
+                  }`}
+                >
+                  {page}
+                </button>
+              )
+            )}
+
+            {/* NEXT */}
+            <button
+              type="button"
+              onClick={() => handlePageChange(currentPage + 1)}
+              disabled={currentPage === totalPages}
+              aria-label="Next page"
+              className="flex h-11 w-11 items-center justify-center border border-[#DCE3E9] bg-white text-[#0B1F33] transition-all duration-300 hover:border-[#F07824] hover:bg-[#F07824] hover:text-white disabled:cursor-not-allowed disabled:opacity-40 disabled:hover:border-[#DCE3E9] disabled:hover:bg-white disabled:hover:text-[#0B1F33]"
+            >
+              <ChevronRight size={19} />
+            </button>
+          </div>
+        )}
+
+        {/* BLOG COUNT */}
+        <p className="mt-5 text-center text-xs font-medium tracking-wide text-[#64748B]">
+          Showing {blogs.length === 0 ? 0 : startIndex + 1}–
+          {Math.min(startIndex + ITEMS_PER_PAGE, blogs.length)} of{" "}
+          {blogs.length} Blogs
+        </p>
+
       </div>
     </section>
   );

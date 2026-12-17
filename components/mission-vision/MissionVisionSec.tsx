@@ -14,37 +14,6 @@ export default function MissionVisionSec() {
   return (
     <section className="bg-[#F4F6F8] py-8 sm:py-12 lg:py-12">
       <div className="mx-auto max-w-[1600px] px-5 sm:px-8 lg:px-12">
-        {/* Section Heading */}
-        <motion.div
-          initial={shouldReduceMotion ? false : { opacity: 0, y: 25 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true }}
-          transition={{ duration: 0.6 }}
-          className="mx-auto mb-12 max-w-2xl text-center sm:mb-14"
-        >
-          <motion.div
-            initial={shouldReduceMotion ? false : { opacity: 0, y: 20 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            transition={{ duration: 0.7 }}
-            className="mb-4 flex items-center justify-center gap-3"
-          >
-            <span className="h-[2px] w-8 bg-[#F07824]" />
-
-            <span className="text-[11px] font-extrabold uppercase tracking-[0.23em] text-[#D85F12] sm:text-xs">
-              {renvoContentData["components_mission-vision_MissionVisionSec"].strings["text001"]}</span>
-
-            <span className="h-[2px] w-8 bg-[#F07824]" />
-          </motion.div>
-
-          <h2 className="mt-3 text-3xl font-extrabold leading-tight text-[#0B1F33] sm:text-4xl lg:text-5xl">
-            {renvoContentData["components_mission-vision_MissionVisionSec"].strings["text002"]}</h2>
-
-          <div className="mx-auto mt-5 h-1 w-16 rounded-full bg-[#F07824]" />
-
-          <p className="mt-5 text-sm leading-7 text-[#64748B] sm:text-base">
-            {renvoContentData["components_mission-vision_MissionVisionSec"].strings["text003"]}</p>
-        </motion.div>
 
         {/* Mission & Vision Cards */}
         <div className="grid grid-cols-1 gap-6 md:grid-cols-2 lg:gap-8">

@@ -76,7 +76,7 @@ export default function Footer() {
       {/* DECORATIVE ORANGE GLOW */}
       <div className="pointer-events-none absolute -right-40 top-20 -z-10 h-[450px] w-[450px] rounded-full bg-[#F07824]/10 blur-[130px]" />
 
-      <div className="mx-auto max-w-[1600px] px-5 sm:px-8 lg:px-12 xl:px-16">
+      <div className="mx-auto max-w-[1600px] px-5 sm:px-8 lg:px-12">
         {/* FOOTER COLUMNS */}
         <div className="grid grid-cols-1 gap-12 py-14 sm:grid-cols-2 lg:grid-cols-12 lg:gap-8 lg:py-16">
           {/* COMPANY INFO */}
