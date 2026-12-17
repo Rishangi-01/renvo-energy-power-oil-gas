@@ -98,7 +98,6 @@ export default function GetQuoteSection() {
                 sizes="(max-width: 1024px) 100vw, 45vw"
                 className="object-cover opacity-20"
               />
-              <div className="absolute inset-0 bg-gradient-to-br from-[#0B1F33]/95 via-[#0B1F33]/90 to-[#123B56]/90" />
             </div>
 
             {/* Decorative Elements */}

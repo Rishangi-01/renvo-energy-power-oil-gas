@@ -541,8 +541,8 @@
         "headingHighlight": "expert industrial",
         "headingSuffix": " insights",
         "description": "Explore the essentials of reproductive health, learn about your options, and discover how informed decisions can help you navigate your industrial journey.",
-        "linkTemplate": "/blog/blog-details",
-        "detailsHref": "/blog/blog-details",
+        "linkTemplate": "/blogs/blog-details",
+        "detailsHref": "/blogs/blog-details",
         "readLabelTemplate": "Read {title}",
         "moreDetailsLabel": "More Details",
         "paginationAriaLabel": "Blog pagination",
@@ -1694,7 +1694,7 @@
             "allPostsLabel": "View all posts",
             "posts": [
               {
-                "slug": "/blog/blog-details",
+                "slug": "/blogs/blog-details",
                 "category": "Holistic Wellness",
                 "date": "July 1, 2024",
                 "title": "Spring is in the Air and So Our These Amazing Spa Offers",
@@ -1734,7 +1734,7 @@
                 }
               },
               {
-                "slug": "/blog/blog-details",
+                "slug": "/blogs/blog-details",
                 "category": "Engineering",
                 "date": "June 24, 2024",
                 "title": "The Art of Engineering: Essential Oils for Deep Relaxation",
@@ -1774,7 +1774,7 @@
                 }
               },
               {
-                "slug": "/blog/blog-details",
+                "slug": "/blogs/blog-details",
                 "category": "Holistic Wellness",
                 "date": "June 15, 2024",
                 "title": "VIP Holistic Wellness Rituals for Mind & Body Renewal",
@@ -1814,7 +1814,7 @@
                 }
               },
               {
-                "slug": "/blog/blog-details",
+                "slug": "/blogs/blog-details",
                 "category": "Holistic Wellness",
                 "date": "July 1, 2024",
                 "title": "Spring is in the Air and So Our These Amazing Spa Offers",
@@ -1853,7 +1853,7 @@
                 }
               },
               {
-                "slug": "/blog/blog-details",
+                "slug": "/blogs/blog-details",
                 "category": "Engineering",
                 "date": "June 24, 2024",
                 "title": "The Art of Engineering: Essential Oils for Deep Relaxation",
@@ -1892,7 +1892,7 @@
                 }
               },
               {
-                "slug": "/blog/blog-details",
+                "slug": "/blogs/blog-details",
                 "category": "Holistic Wellness",
                 "date": "June 15, 2024",
                 "title": "VIP Holistic Wellness Rituals for Mind & Body Renewal",
@@ -3181,7 +3181,7 @@
         "readLabel": "Read More",
         "badgeLabel": "Our Blog",
         "readArticleLabel": "Read Article",
-        "listingHref": "/blog/blog-details",
+        "listingHref": "/blogs/blog-details",
         "previousPageLabel": "Previous page",
         "nextPageLabel": "Next page",
         "pageLabelTemplate": "Page {page}",
@@ -3195,7 +3195,7 @@
             "title": "The Art of Relaxation: Finding Your Inner Peace",
             "description": "Discover how mindful relaxation and soothing spa rituals can help restore your natural energy and bring balance to your everyday life.",
             "image": "/images/blog.webp",
-            "href": "/blog/art-of-relaxation"
+            "href": "/blogs/blog-detailsn"
           },
           {
             "id": "02",
@@ -3206,7 +3206,7 @@
             "title": "Unlock the Secret to Naturally Glowing Skin",
             "description": "Explore simple skincare rituals, industrial ingredients and professional facial treatments for healthy, radiant-looking skin.",
             "image": "/images/gallery-1.webp",
-            "href": "/blog/naturally-glowing-skin"
+            "href": "/blogs/blog-detailsn"
           },
           {
             "id": "03",
@@ -3217,7 +3217,7 @@
             "title": "Self-Care Is Not a Luxury, It's a Lifestyle",
             "description": "Learn why taking time for yourself matters and how little wellness habits can make a beautiful difference in your daily routine.",
             "image": "/images/about-treatment.webp",
-            "href": "/blog/self-care-lifestyle"
+            "href": "/blogs/blog-detailse"
           },
           {
             "id": "04",
@@ -3228,7 +3228,7 @@
             "title": "The Beauty of Rejuvenation: Refresh Your Mind & Body",
             "description": "Discover luxurious beauty treatments and rejuvenating spa experiences that help you feel refreshed, confident and naturally beautiful.",
             "image": "/images/about-treatment.webp",
-            "href": "/blog/rejuvenation"
+            "href": "/blogs/blog-detailsn"
           },
           {
             "id": "05",
@@ -3239,7 +3239,7 @@
             "title": "Your Complete Guide to Healthy Skin Care",
             "description": "From daily cleansing to nourishing treatments, explore expert skincare tips that help maintain soft, healthy and glowing skin.",
             "image": "/images/about-treatment.webp",
-            "href": "/blog/healthy-skin-care"
+            "href": "/blogs/blog-detailse"
           },
           {
             "id": "06",
@@ -3250,7 +3250,7 @@
             "title": "Why Regular Spa Treatments Are Good for You",
             "description": "Understand the benefits of regular spa sessions, therapeutic massages and relaxation rituals for your overall wellness and self-care.",
             "image": "/images/about-treatment.webp",
-            "href": "/blog/regular-spa-treatments"
+            "href": "/blogs/blog-detailss"
           },
           {
             "id": "07",
@@ -3261,7 +3261,7 @@
             "title": "Creating Your Own Everyday Wellness Ritual",
             "description": "Transform your everyday routine with mindful habits, calming rituals and simple self-care practices that nurture your body and mind.",
             "image": "/images/about-treatment.webp",
-            "href": "/blog/everyday-wellness-ritual"
+            "href": "/blogs/blog-detailsl"
           },
           {
             "id": "08",
@@ -3272,7 +3272,7 @@
             "title": "The Ultimate Guide to a Relaxing Facial Experience",
             "description": "Explore the art of professional facials, from deep cleansing to skin nourishment, and discover the secret to a refreshed complexion.",
             "image": "/images/about-treatment.webp",
-            "href": "/blog/relaxing-facial-experience"
+            "href": "/blogs/blog-detailse"
           }
         ]
       },
@@ -4656,25 +4656,25 @@
           "title": "The Art of Relaxation: Finding Your Inner Peace",
           "date": "December 12, 2026",
           "image": "/images/about-treatment.webp",
-          "href": "/blog/art-of-relaxation"
+          "href": "/blogs/blog-detailsn"
         },
         {
           "title": "Unlock the Secret to Naturally Glowing Skin",
           "date": "December 10, 2026",
           "image": "/images/beauty-1.webp",
-          "href": "/blog/naturally-glowing-skin"
+          "href": "/blogs/blog-detailsn"
         },
         {
           "title": "Self-Care Is Not a Luxury, It's a Lifestyle",
           "date": "December 08, 2026",
           "image": "/images/about-relax.webp",
-          "href": "/blog/self-care-lifestyle"
+          "href": "/blogs/blog-detailse"
         },
         {
           "title": "Benefits of Engineering for Your Mind & Body",
           "date": "December 05, 2026",
           "image": "/images/stone-spa.webp",
-          "href": "/blog/aromatherapy-benefits"
+          "href": "/blogs/blog-detailss"
         }
       ],
       "contactImage": "/images/about-relax.webp",
@@ -5789,7 +5789,7 @@
           "description": "Discover how skilled engineers and innovative technologies are transforming modern industrial operations.",
           "image": "/images/blog-1.webp",
           "date": "23 April, 2026",
-          "slug": "/blog/the-engineer-of-industrial",
+          "slug": "/blogs/blog-details",
           "category": "Engineering",
           "likes": 24,
           "comments": 12
@@ -5800,7 +5800,7 @@
           "description": "Learn how effective workflow management improves productivity, operational efficiency, and business performance.",
           "image": "/images/blog-2.webp",
           "date": "18 May, 2026",
-          "slug": "/blog/management-of-workflows",
+          "slug": "/blogs/blog-details",
           "category": "Management",
           "likes": 36,
           "comments": 18
@@ -5811,7 +5811,7 @@
           "description": "Explore the latest industrial strategies, advanced machinery, and technologies driving business growth.",
           "image": "/images/blog-3.webp",
           "date": "05 June, 2026",
-          "slug": "/blog/industrial-profits-grow",
+          "slug": "/blogs/blog-details",
           "category": "Industry",
           "likes": 42,
           "comments": 15
@@ -5886,7 +5886,7 @@
           "description": "Building strong and reliable infrastructure with advanced engineering, precision construction, and innovative structural solutions.",
           "image": "/images/service-1.webp",
           "icon": "Building2",
-          "href": "/industries/bridge-construction"
+          "href": "/services"
         },
         {
           "id": "02",
@@ -5894,7 +5894,7 @@
           "description": "Delivering comprehensive mechanical engineering solutions through modern technology, expert craftsmanship, and precision.",
           "image": "/images/service-2.webp",
           "icon": "Cog",
-          "href": "/industries/mechanical-engineering"
+          "href": "/services"
         },
         {
           "id": "03",
@@ -5902,7 +5902,7 @@
           "description": "Supporting the energy sector with dependable infrastructure, innovative technologies, and sustainable industrial solutions.",
           "image": "/images/service-3.webp",
           "icon": "Factory",
-          "href": "/industries/empower-energies"
+          "href": "/services"
         }
       ],
       "strings": {
@@ -5999,7 +5999,7 @@
           "name": "Holden McGroin",
           "role": "Engineer",
           "image": "/images/team-1.webp",
-          "profile": "/team/holden-mcgroin",
+          "profile": "/team/team-details",
           "social": {
             "facebook": "#",
             "twitter": "#",
@@ -6012,7 +6012,7 @@
           "name": "Sebastian Turner",
           "role": "Business Consultant",
           "image": "/images/team-2.webp",
-          "profile": "/team/sebastian-turner",
+          "profile": "/team/team-details",
           "social": {
             "facebook": "#",
             "twitter": "#",
@@ -6025,7 +6025,7 @@
           "name": "Jack Mehoff",
           "role": "Engineer",
           "image": "/images/team-3.webp",
-          "profile": "/team/jack-mehoff",
+          "profile": "/team/team-details",
           "social": {
             "facebook": "#",
             "twitter": "#",
@@ -6038,7 +6038,7 @@
           "name": "George Wilson",
           "role": "Business Consultant",
           "image": "/images/team-4.webp",
-          "profile": "/team/george-wilson",
+          "profile": "/team/team-details",
           "social": {
             "facebook": "#",
             "twitter": "#",
@@ -6156,7 +6156,7 @@
         "text006": "Industrial Features",
         "text007": "We deliver comprehensive energy, power, oil and gas solutions backed by engineering expertise, advanced technology, and a commitment to operational excellence.",
         "text008": "Quality Driven. Safety Focused. Future Ready.",
-        "text009": "/about-us",
+        "text009": "/why-choose-us",
         "text010": "Discover More"
       }
     },
